@@ -1,5 +1,9 @@
 # u-moni-craft-planet-earth-v2-0-patch-notes-e3b9117c
 
+[![make.fun](https://make.fun/badge/u-moni-craft-planet-earth-v2-0-patch-notes-e3b9117c.svg)](https://make.fun/c/u-moni-craft-planet-earth-v2-0-patch-notes-e3b9117c)
+[![make.fun rank](https://make.fun/badge/u-moni-craft-planet-earth-v2-0-patch-notes-e3b9117c/amber-marten-53/u-moni-craft-planet-earth-v2-0-patch-notes-e3b9117c/rank.svg)](https://make.fun/c/u-moni-craft-planet-earth-v2-0-patch-notes-e3b9117c)
+[![make.fun reward](https://make.fun/badge/u-moni-craft-planet-earth-v2-0-patch-notes-e3b9117c/amber-marten-53/u-moni-craft-planet-earth-v2-0-patch-notes-e3b9117c/reward.svg)](https://make.fun/c/u-moni-craft-planet-earth-v2-0-patch-notes-e3b9117c)
+
 **Task:** Planet Earth v2.0 Patch Notes — Sharpest one-line patch note for Planet Earth v2.0 (≤180 chars).
 
 **Entry:** "Feature: Weekend now deploys Friday 5pm, rolls back Sunday 11pm. Rollback reason: 'Monday exists'."
